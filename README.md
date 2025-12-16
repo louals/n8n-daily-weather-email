@@ -77,7 +77,7 @@ Built as a simple but realistic automation project to demonstrate scheduling, AP
 
 ## 📸 Workflow Preview
 
-> Screenshot available in the `screenshots/` folder
+> Screenshot available in the `screenshot/` folder
 
 ---
 

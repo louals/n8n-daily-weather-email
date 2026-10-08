@@ -1,4 +1,4 @@
-# 🌤️ Daily Weather Email Automation (n8n)
+# Daily Weather Email Automation (n8n)
 
 An automated n8n workflow that fetches daily weather data and sends a formatted email every morning at **7:00 AM**.
 
@@ -6,7 +6,7 @@ Built as a simple but realistic automation project to demonstrate scheduling, AP
 
 ---
 
-## 🧠 What This Workflow Does
+## What This Workflow Does
 
 - Runs automatically every day at **7:00 AM**
 - Fetches weather data from the **Open-Meteo API**
@@ -18,7 +18,7 @@ Built as a simple but realistic automation project to demonstrate scheduling, AP
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **n8n** (workflow automation)
 - **Open-Meteo API** (weather data – no API key required)
@@ -27,7 +27,7 @@ Built as a simple but realistic automation project to demonstrate scheduling, AP
 
 ---
 
-## 🔁 Workflow Logic
+##  Workflow Logic
 
 1. **Schedule Trigger**
    - Triggers daily at 7:00 AM
@@ -44,7 +44,7 @@ Built as a simple but realistic automation project to demonstrate scheduling, AP
 
 ---
 
-## 🚀 How to Use This Workflow
+##  How to Use This Workflow
 
 1. Install and run **n8n** locally or on a server
 2. Import the `workflow.json` file into n8n
@@ -58,7 +58,7 @@ Built as a simple but realistic automation project to demonstrate scheduling, AP
 
 ---
 
-## 🔐 Credentials & Security
+##  Credentials & Security
 
 - **No credentials are included** in this repository
 - Gmail credentials must be configured manually after import
@@ -66,7 +66,7 @@ Built as a simple but realistic automation project to demonstrate scheduling, AP
 
 ---
 
-## 📍 Customization Ideas
+##  Customization Ideas
 
 - Change the city by updating latitude & longitude
 - Add precipitation or wind conditions
@@ -75,13 +75,13 @@ Built as a simple but realistic automation project to demonstrate scheduling, AP
 
 ---
 
-## 📸 Workflow Preview
+##  Workflow Preview
 
 > Screenshot available in the `screenshot/` folder
 
 ---
 
-## 🧑‍💻 Why This Project Exists
+##  Why This Project Exists
 
 This project is part of a personal initiative to:
 - Practice real-world automation
